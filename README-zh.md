@@ -92,26 +92,25 @@ plugins\
 | `editor_key` | 开关键，默认 `F5`（可改 F1–F24 除 F4、INSERT、HOME、END、PAUSE、SCROLLLOCK 或 0x7A 这类虚拟键码）。 |
 | `add` / `remove` / `keep` / `skip` | 单个物品的名单（用日志里显示的十六进制 id）。 |
 
-## 五、自己编译（本汉化版没有附带二进制）
+## 五、直接下成品 / 自己编译
 
-源码是 C++20 + CMake，编译产物是 `modmee.asi` + `modmee_core.dll`。需要：
+**成品包（推荐）**：到 [Releases](https://github.com/xiaoxiaosail/modmee-character-editor-zh/releases) 下载
+`ModmeeCharacterEditor-zh.zip`，解压后按第二节放进 `plugins` 即可。这个包由仓库的 GitHub Actions
+在 `windows-latest` 上用 MSVC x64 自动编译，每次 push 都会重新构建。
+
+想自己编也行。源码是 C++20 + CMake，编译产物是 `modmee.asi` + `modmee_core.dll`。需要：
 
 1. **Visual Studio 2022**，勾选「使用 C++ 的桌面开发」工作负载（MSVC 19.44+）
 2. **CMake 3.20+**
-3. **VISE SDK**（VISE 仓库里的 `sdk/include`，里面有 `vise.hpp`）
-
-在仓库根目录双击 `build-zh.bat`，或命令行：
-
-```bat
-build-zh.bat "X:\路径\VISE\sdk\include"
-```
-
-等价于手动执行：
+3. **VISE SDK**（VISE 仓库里的 `sdk/include`，里面有 `vise.hpp`）。本仓库已把 VISE 0.3.2 的 SDK
+   头文件收录在 `third_party/vise/sdk/include`（MIT，附 LICENSE），所以用默认路径就能直接编：
 
 ```bat
-cmake -S source -B build -DVISE_SDK="X:\路径\VISE\sdk\include"
+cmake -S source -B build -A x64 -DVISE_SDK=third_party\vise\sdk\include
 cmake --build build --config Release
 ```
+
+在仓库根目录双击 `build-zh.bat` 也可以（不带参数时它默认用仓库内置的 SDK；要换 SDK 就把路径当第一个参数传入）。
 
 产物在 `build\Release\`。CMakeLists 里已经带 `/utf-8`，中文源码可以直接编译，不需要额外设置。
 

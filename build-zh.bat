@@ -10,6 +10,7 @@ rem ============================================================
 
 set "SDK=%~1"
 if "%SDK%"=="" set "SDK=%VISE_SDK%"
+if "%SDK%"=="" if exist "%~dp0third_party\vise\sdk\include\vise.hpp" set "SDK=%~dp0third_party\vise\sdk\include"
 if "%SDK%"=="" (
     echo.
     echo [!] 还需要 VISE SDK 的 include 目录路径。

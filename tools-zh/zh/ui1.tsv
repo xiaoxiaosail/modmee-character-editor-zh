@@ -1,0 +1,152 @@
+﻿# ui1.inc 汉化映射：文件<TAB>行号<TAB>原文<TAB>译文
+ui1.inc	64	This person	这个人物
+ui1.inc	65	A person of the world - what you change stays on them in the world	世界中的某个人物 - 你的修改会保留在他们身上
+ui1.inc	67	Jason	杰森
+ui1.inc	68	Story character, in the clothes he wears in the game	剧情角色，穿着游戏中他原本的衣服
+ui1.inc	70	Lucia	露西亚
+ui1.inc	71	Story character, in the clothes she wears in the game	剧情角色，穿着游戏中她原本的衣服
+ui1.inc	118	Type to search   Up/Down choose   Enter: switch   PgUp/PgDn page   Esc or F5 close	输入即搜索   上/下 选择   回车：切换   PgUp/PgDn 翻页   Esc 或 F5 关闭
+ui1.inc	121	Search characters - just type	搜索人物 - 直接输入即可
+ui1.inc	124	own look	自己的外观
+ui1.inc	124	the look of 	外观来自 
+ui1.inc	124	someone's look	某人的外观
+ui1.inc	127	Lucia	露西亚
+ui1.inc	127	Jason	杰森
+ui1.inc	128	Story characters	剧情角色
+ui1.inc	129	Lucia	露西亚
+ui1.inc	130	Lucia	露西亚
+ui1.inc	130	In the editor now - 	正在编辑器中 - 
+ui1.inc	130	Story character	剧情角色
+ui1.inc	131	Jason	杰森
+ui1.inc	132	Jason	杰森
+ui1.inc	132	In the editor now - 	正在编辑器中 - 
+ui1.inc	132	Story character	剧情角色
+ui1.inc	134	Any person	任意人物
+ui1.inc	135	people	人物
+ui1.inc	135	nearest	最近
+ui1.inc	136	People of the world	世界中的人物
+ui1.inc	138	In the editor now - a person of the world	正在编辑器中 - 世界中的人物
+ui1.inc	138	, not saved yet	，尚未保存
+ui1.inc	138	, saved	，已保存
+ui1.inc	140	people	人物
+ui1.inc	143	Choose someone else from the list	从列表中选择其他人物
+ui1.inc	143	Choose from 	从 
+ui1.inc	143	 people of the world	 个世界人物中选择
+ui1.inc	146	The nearest person	最近的人物
+ui1.inc	146	nearest	最近
+ui1.inc	147	The nearest person	最近的人物
+ui1.inc	147	Stand within 4 m of them	站到他们 4 米以内
+ui1.inc	158	Saved characters  %zu	已保存角色  %zu
+ui1.inc	164	snprintf(b, sizeof b, "Put on %s - %d change%s", g_pe.label.c_str(), ps.changes, ps.changes == 1 ? "" : "s");	snprintf(b, sizeof b, "已应用到 %s - %d 项改动", g_pe.label.c_str(), ps.changes);
+ui1.inc	171	Jason	杰森
+ui1.inc	171	Lucia	露西亚
+ui1.inc	174	Character 	角色 
+ui1.inc	176	Saved characters  %zu	已保存角色  %zu
+ui1.inc	179	Character 	角色 
+ui1.inc	182	snprintf(b, sizeof b, "%s - %s, %d slider%s, %d piece%s", who.c_str(), s.label.c_str(), s.changes, s.changes == 1 ? "" : "s", s.picks, s.picks == 1 ? "" : "s");	snprintf(b, sizeof b, "%s - %s，%d 项滑条改动，%d 件物品改动", who.c_str(), s.label.c_str(), s.changes, s.picks);
+ui1.inc	185	Character 	角色 
+ui1.inc	190	Nobody here fits '	没有匹配 '
+ui1.inc	190	'. Clear the search box, or open 'Any person' to search everyone.	' 的人物。请清空搜索框，或打开「任意人物」搜索全部人物。
+ui1.inc	192	One click or Enter switches. What you changed on the one in the editor stays on them.	单击或按回车即可切换。你在编辑器中改动过的人物会保留这些改动。
+ui1.inc	199	Lucia	露西亚
+ui1.inc	199	Jason	杰森
+ui1.inc	199	 is in the editor now.	 正在编辑器中。
+ui1.inc	221	Beard and eyebrows	胡须与眉毛
+ui1.inc	221	The hair	头发
+ui1.inc	221	 (Undo goes back).	（撤销可还原）。
+ui1.inc	278	Leg sleeve, right	右腿整面
+ui1.inc	279	Ear, right lower	右耳（下）
+ui1.inc	280	Arm sleeve, right	右臂整面
+ui1.inc	281	Lower back	后腰
+ui1.inc	282	Whole back	整个背部
+ui1.inc	283	Back	背部
+ui1.inc	284	Neck, front	颈前
+ui1.inc	285	Upper back	上背
+ui1.inc	286	Hand, left	左手
+ui1.inc	287	Chest, left	左胸
+ui1.inc	288	Upper arm, right back	右上臂后侧
+ui1.inc	289	Hip, right	右胯
+ui1.inc	290	Hip, left	左胯
+ui1.inc	291	Ankle, left outer	左外踝
+ui1.inc	292	Lower back, centre	后腰中央
+ui1.inc	293	Chest, centre	胸口中央
+ui1.inc	294	Middle of the back	背中
+ui1.inc	295	Arm sleeve, left	左臂整面
+ui1.inc	296	Upper back, left	左上背
+ui1.inc	297	Ribs, right	右肋
+ui1.inc	298	Ear, left lower	左耳（下）
+ui1.inc	299	Stomach	腹部
+ui1.inc	300	Neck, right	颈右
+ui1.inc	301	Wrist, left back	左腕后侧
+ui1.inc	302	Collarbone, centre	锁骨中央
+ui1.inc	303	Knee, right back	右膝后侧
+ui1.inc	304	Lower leg, left	左小腿
+ui1.inc	305	Whole collarbone	整个锁骨
+ui1.inc	306	Neck, left	颈左
+ui1.inc	307	Forearm, right back	右小臂后侧
+ui1.inc	308	Upper arm, right outer	右上臂外侧
+ui1.inc	309	Lower leg, right	右小腿
+ui1.inc	310	Elbow, right back	右肘后侧
+ui1.inc	311	Lower leg, right outer	右小腿外侧
+ui1.inc	312	Stomach, centre	腹部中央
+ui1.inc	313	Thigh, left front	左大腿前侧
+ui1.inc	314	Lower leg, left back	左小腿后侧
+ui1.inc	315	Wrist, right back	右腕后侧
+ui1.inc	316	Lower leg, left front	左小腿前侧
+ui1.inc	317	Chest, right	右胸
+ui1.inc	318	Whole chest	整个胸部
+ui1.inc	319	Upper back, right	右上背
+ui1.inc	320	Wrist, left front	左腕前侧
+ui1.inc	321	Leg sleeve, left	左腿整面
+ui1.inc	322	Upper arm, left back	左上臂后侧
+ui1.inc	323	Temple, right	右侧太阳穴
+ui1.inc	324	Forearm, right	右小臂
+ui1.inc	325	Fingers, left	左手手指
+ui1.inc	326	Shoulder, left	左肩
+ui1.inc	327	Forearm, right outer	右小臂外侧
+ui1.inc	328	Ear, right front	右耳（前）
+ui1.inc	329	Thigh, right outer	右大腿外侧
+ui1.inc	330	Wrist, left	左腕
+ui1.inc	331	Upper back, centre	上背中央
+ui1.inc	332	Thigh, left outer	左大腿外侧
+ui1.inc	333	Ribs, left	左肋
+ui1.inc	334	Thigh, right back	右大腿后侧
+ui1.inc	335	Lower leg, left outer	左小腿外侧
+ui1.inc	336	Upper arm, left front	左上臂前侧
+ui1.inc	337	Thigh, right front	右大腿前侧
+ui1.inc	338	Shoulder, right	右肩
+ui1.inc	339	Hand, right	右手
+ui1.inc	340	Wrist, right	右腕
+ui1.inc	341	Upper arm, left outer	左上臂外侧
+ui1.inc	342	Forearm, left outer	左小臂外侧
+ui1.inc	343	Lower leg, right back	右小腿后侧
+ui1.inc	344	Ankle, right outer	右外踝
+ui1.inc	345	Torso, front	躯干前侧
+ui1.inc	346	Thumb, right	右手拇指
+ui1.inc	347	Back of the neck	颈后
+ui1.inc	348	Torso, centre	躯干中央
+ui1.inc	349	Knee, left	左膝
+ui1.inc	350	Torso, right	躯干右侧
+ui1.inc	351	Fingers, right	右手手指
+ui1.inc	352	Elbow, left back	左肘后侧
+ui1.inc	353	Ankle, left back	左踝后侧
+ui1.inc	354	Forearm, left back	左小臂后侧
+ui1.inc	355	Thigh, left back	左大腿后侧
+ui1.inc	356	Eyebrow, left	左眉
+ui1.inc	357	Foot, left	左脚
+ui1.inc	358	Knee, right	右膝
+ui1.inc	359	Ear, left back	左耳（后）
+ui1.inc	360	Wrist, left outer	左腕外侧
+ui1.inc	376	a piece	一件物品
+ui1.inc	412	replaces 	替换 
+ui1.inc	470	Other places	其他部位
+ui1.inc	475	Body	身体
+ui1.inc	483	  \xC2\xB7  wearing 	  \xC2\xB7  正在穿戴 
+ui1.inc	489	on now	已穿戴
+ui1.inc	494	Style 	款式 
+ui1.inc	502	What the people of the game wear (	游戏中人物身上的穿戴（
+ui1.inc	502	): Enter puts one on. The first time it can take a few seconds to show.	 项）：回车即可穿上。首次可能需要几秒钟才会显示。
+ui1.inc	506	on now	已穿戴
+ui1.inc	556	Beard and eyebrows	胡须与眉毛
+ui1.inc	556	The hair	头发
+ui1.inc	556	 (Undo goes back).	（撤销可还原）。

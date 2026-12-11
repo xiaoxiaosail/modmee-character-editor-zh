@@ -1,0 +1,76 @@
+﻿# wear.inc / wear_ui.inc 汉化映射
+wear.inc	662	{"Hair and beard", "hair, beard, eyebrows and chest hair", {31, 32, 33, 34, 35, 41}},	{"头发与胡须", "头发、胡须、眉毛和胸毛", {31, 32, 33, 34, 35, 41}},
+wear.inc	663	{"Makeup and nails", "makeup and nails", {36, 37}},	{"妆容与指甲", "妆容和指甲", {36, 37}},
+wear.inc	664	{"Tattoos", "tattoos", {38}},	{"纹身", "纹身", {38}},
+wear.inc	665	{"Clothes", "clothes", {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 29, 10, 11, 12, 13, 14, 15, 16, 26, 27, 28, 30}},	{"服装", "服装", {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 29, 10, 11, 12, 13, 14, 15, 16, 26, 27, 28, 30}},
+wear.inc	666	{"Jewellery and accessories", "jewellery, hats, glasses and accessories", {17, 18, 19, 20, 21, 22, 23, 24, 25, 39, 40, 42}},	{"珠宝与配饰", "珠宝、帽子、眼镜和配饰", {17, 18, 19, 20, 21, 22, 23, 24, 25, 39, 40, 42}},
+wear.inc	669	const char* const WD_SHORT[] = {"Tops", "Shirts", "Sweatshirts", "Hoodies", "Jackets", "Vests", "Bras", "Bodysuits", "Dresses", "Coveralls",	const char* const WD_SHORT[] = {"上衣", "衬衫", "运动衫", "连帽卫衣", "夹克", "背心", "文胸", "连体衣", "连衣裙", "连身衣",
+wear.inc	670	"Pants", "Shorts", "Skirts", "Bikini", "Leggings", "Shoes", "Socks", "Hats", "Helmets", "Masks",	"长裤", "短裤", "短裙", "比基尼", "打底裤", "鞋", "袜子", "帽子", "头盔", "面具",
+wear.inc	671	"Glasses", "Headphones", "Necklaces", "Watches", "Bracelets", "Rings", "Gloves", "Bags", "Armor", "Outfits",	"眼镜", "耳机", "项链", "手表", "手链", "戒指", "手套", "包", "护甲", "套装",
+wear.inc	672	"Other", "Hairstyle", "Hair colour", "Beard", "Beard colour", "Eyebrows", "Makeup", "Nails", "Tattoos", "Piercings",	"其他", "发型", "发色", "胡须", "胡须颜色", "眉毛", "妆容", "指甲", "纹身", "穿孔",
+wear.inc	673	"Grills", "Chest hair", "Other"};	"牙饰", "胸毛", "其他"};
+wear_ui.inc	20	std::string wd_who() { return g_pe.on ? g_pe.label : !cc_other() ? "Lucia" : g_cc_who == PERSCHAR_JASON ? "Jason" : "This character"; }	std::string wd_who() { return g_pe.on ? g_pe.label : !cc_other() ? "露西亚" : g_cc_who == PERSCHAR_JASON ? "杰森" : "此角色"; }
+wear_ui.inc	69	const char* const WD_ONE[] = {"top", "shirt", "sweatshirt", "hoodie", "jacket", "vest", "bra", "bodysuit", "dress", "coverall",	const char* const WD_ONE[] = {"上衣", "衬衫", "运动衫", "连帽卫衣", "夹克", "背心", "文胸", "连体衣", "连衣裙", "连身衣",
+wear_ui.inc	70	"pants", "shorts", "skirt", "bikini bottom", "leggings", "shoes", "socks", "hat", "helmet", "mask",	"长裤", "短裤", "短裙", "比基尼下装", "打底裤", "鞋", "袜子", "帽子", "头盔", "面具",
+wear_ui.inc	71	"glasses", "headphones", "necklace", "watch", "bracelet", "ring", "gloves", "bag", "armor", "outfit",	"眼镜", "耳机", "项链", "手表", "手链", "戒指", "手套", "包", "护甲", "套装",
+wear_ui.inc	72	"piece", "hair", "hair colour", "beard", "beard colour", "eyebrows", "makeup", "nails", "tattoo", "piercing",	"物品", "头发", "发色", "胡须", "胡须颜色", "眉毛", "妆容", "指甲", "纹身", "穿孔",
+wear_ui.inc	73	"grills", "chest hair", "piece"};	"牙饰", "胸毛", "物品"};
+wear_ui.inc	109	Lucia's own hair	露西亚自己的头发
+wear_ui.inc	133	's 	的
+wear_ui.inc	275	Beard and eyebrow colour	胡须与眉毛颜色
+wear_ui.inc	275	Hair colour	发色
+wear_ui.inc	275	 - drag on the ring and the square	 - 在色环和方块上拖动
+wear_ui.inc	282	v.keys = std::string("Left/Right: colour   Up/Down: brightness   Shift+Up/Down: strength   Home: the game's own colour   Shift+Left/Right: kinds") +	v.keys = std::string("左/右：颜色   上/下：明度   Shift+上/下：强度   Home：回到游戏原本颜色   Shift+左/右：类别") +
+wear_ui.inc	283	(hc_wheel_only(k) ? "" : "   Enter: on to the shapes") + "   PgUp/PgDn page   Esc or F5 close";	(hc_wheel_only(k) ? "" : "   回车：转到造型") + "   PgUp/PgDn 翻页   Esc 或 F5 关闭";
+wear_ui.inc	302	Beard and eyebrows	胡须与眉毛
+wear_ui.inc	302	The hair	头发
+wear_ui.inc	302	: the game's own colour again (Undo goes back).	：已恢复游戏原本的颜色（撤销可还原）。
+wear_ui.inc	302	: the game's own colour already.	：本来就是游戏原本的颜色。
+wear_ui.inc	331	v.keys = "Type to search   Up/Down choose   Enter: put it on (again: take it off, for tattoos, makeup and jewellery)   Del: none   Home: default   PgUp/PgDn page   Esc or F5 close";	v.keys = "输入即搜索   上/下 选择   回车：穿上（再按一次脱下，纹身、妆容、珠宝适用）   Del：不穿   Home：默认   PgUp/PgDn 翻页   Esc 或 F5 关闭";
+wear_ui.inc	337	const std::string pick = std::string(kinds.size() > 1 ? "Pick a kind above (Left/Right). " : "") +	const std::string pick = std::string(kinds.size() > 1 ? "先在上方选一个类别（左/右）。" : "") +
+wear_ui.inc	338	(stack ? "Enter adds a piece, again takes it off." : "Rest on a piece to try it on, Enter keeps it.");	(stack ? "回车添加一件，再按一次脱下。" : "停在物品上可试穿，回车保留。");
+wear_ui.inc	340	pick + " Save puts it on every " + g_pe.label + " in the world."	pick + " 保存后会应用到世界中每一个 " + g_pe.label + "。"
+wear_ui.inc	342	pick + " It stays in every look and through the story; what you choose in a shop or at a barber's is kept too."	pick + " 它会保留在所有外观中并贯穿整个剧情；你在商店或理发店里的选择同样会被保留。"
+wear_ui.inc	345	Show pieces\x1f	显示范围\x1f
+wear_ui.inc	345	For this body|Both sexes	当前身体|两种性别
+wear_ui.inc	347	Pieces made for the other sex's body go on too. Some sit loosely or cut into the body, and a few do not show at all.	为异性身体制作的物品也会一并穿上。部分会松垮或穿模，少数完全不显示。
+wear_ui.inc	349	The game has nothing of this for 	游戏里没有适合「
+wear_ui.inc	349	's body.	」身体的本类物品。
+wear_ui.inc	354	Makeup and nails are made for women: on a man's body they may not show.	妆容和指甲是为女性制作的：用在男性身体上可能不会显示。
+wear_ui.inc	356	static const char* const what[] = {"random hair", "random makeup and nails", "random tattoos", "a random outfit", "random accessories"};	static const char* const what[] = {"随机头发", "随机妆容和指甲", "随机纹身", "随机一套服装", "随机配饰"};
+wear_ui.inc	357	Surprise me	随机生成
+wear_ui.inc	375	Search 	搜索 
+wear_ui.inc	375	 - type a name or a colour	 - 输入名称或颜色
+wear_ui.inc	381	The look's 	此观的 
+wear_ui.inc	381	's)	的）
+wear_ui.inc	381	's own 	自己的 
+wear_ui.inc	382	on now	当前已穿
+wear_ui.inc	413	snprintf(b, sizeof b, "%zu %s%s", n, n == 1 ? "piece" : "pieces", n > CAP ? " - the first 1200 are shown: type to find the others" : "");	snprintf(b, sizeof b, "%zu 件物品%s", n, n > CAP ? " - 只显示前 1200 件：输入可查找其余" : "");
+wear_ui.inc	418	None	不穿
+wear_ui.inc	418	on now	当前已穿
+wear_ui.inc	420	r.pic = 50, r.gx = col++, r.tag = 1, r.wk = k, r.var = "All " + kn + " off";	r.pic = 50, r.gx = col++, r.tag = 1, r.wk = k, r.var = "全部" + kn + "已卸下";
+wear_ui.inc	424	Default	默认
+wear_ui.inc	430	on now	当前已穿
+wear_ui.inc	451	None of the 	这些 
+wear_ui.inc	451	 fit '	里没有匹配「
+wear_ui.inc	451	', but these do:	」的，但这些有：
+wear_ui.inc	452	 with '	里含「
+wear_ui.inc	453	std::to_string(m) + (m == 1 ? " piece" : " pieces")	std::to_string(m) + " 件"
+wear_ui.inc	456	Nothing on this page fits the search. Clear the search box to see them all.	本页没有匹配搜索的物品。清空搜索框即可看到全部。
+wear_ui.inc	460	Nothing fits the search. Clear the search box to see them all.	没有匹配搜索的物品。清空搜索框即可看到全部。
+wear_ui.inc	464	Give everything on this page back (	把本页的物品全部还原（回到 
+wear_ui.inc	464	's own)	自己的）
+wear_ui.inc	490	// a search's "Pants with 'cargo'": that kind, the search kept	// 搜索到的「含「cargo」的长裤」：切到该类别并保留搜索词
+wear_ui.inc	504	The wardrobe lists the pieces of both sexes now.	衣柜现在会列出两种性别的物品。
+wear_ui.inc	504	The wardrobe lists the pieces made for this body.	衣柜只列出为当前身体制作的物品。
+wear_ui.inc	528	: off - 	 ：已脱下 - 恢复为 
+wear_ui.inc	528	's own again	自己的
+wear_ui.inc	531	: off	：已脱下
+wear_ui.inc	543	: on 	 ：已穿上 
+wear_ui.inc	553	: none	：无
+wear_ui.inc	562	: 	 ：恢复为 
+wear_ui.inc	562	's own again	自己的
+wear_ui.inc	571	's own again	自己的
+wear_ui.inc	1135	The game did not take these pieces just now: nothing was put on 	游戏刚才没有接受这些物品：没有给 
+wear_ui.inc	1135	.	穿上任何东西。
+wear_ui.inc	1220	const char* name = who == PERSCHAR_JASON ? "Jason" : "Lucia";	const char* name = who == PERSCHAR_JASON ? "杰森" : "露西亚";

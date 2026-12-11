@@ -1,0 +1,164 @@
+﻿# creator.inc 汉化映射（二）：各分页的行与帮助文本
+creator.inc	6636	v.keys = "Up/Down choose   Left/Right change   Enter: the next choice, or do it   PgUp/PgDn page   Esc or F5 close";	v.keys = "上/下 选择   左/右 更改   回车：选下一项或执行   PgUp/PgDn 翻页   Esc 或 F5 关闭";
+creator.inc	6623	Off	关
+creator.inc	6623	On	开
+creator.inc	6653	Nothing to set here in this build.	此版本没有可设置的项目。
+creator.inc	6669	: done	：已执行
+creator.inc	7340	v.keys = "Up/Down choose   Left/Right move a slider   Delete: back to its start   PgUp/PgDn page   Ctrl+Z undo   Esc or F5 close";	v.keys = "上/下 选择   左/右 拖动滑条   Delete：回到起点   PgUp/PgDn 翻页   Ctrl+Z 撤销   Esc 或 F5 关闭";
+creator.inc	7345	With body swap on, 	开启身体互换后，
+creator.inc	7345	 is shown with 	 会以
+creator.inc	7345	the look's	该外观的
+creator.inc	7345	 own body: 	 自己的身体显示：
+creator.inc	7352	Surprise me: a random face shape	随机生成：随机脸型
+creator.inc	7364	as is	保持原样
+creator.inc	7366	Reset the face shape	重置脸型
+creator.inc	7369	v.keys = "Type to search   Up/Down choose   Enter: bring them into the editor   Left/Right on a row of choices   PgUp/PgDn page   Esc or F5 close";	v.keys = "输入即搜索   上/下 选择   回车：带入编辑器   选项行用 左/右   PgUp/PgDn 翻页   Esc 或 F5 关闭";
+creator.inc	7370	CHOOSE WHO TO EDIT	选择编辑对象
+creator.inc	7371	This list picks who is in the editor. Pick anyone in the game: what you change (body, size) stays on them in the world.	这个列表决定编辑器里是谁。选游戏中的任意一个人：你改的内容（身体、体型）会保留在世界中的他们身上。
+creator.inc	7372	It puts nobody's look on Lucia or Jason: for that, press 'Lucia' or 'Jason' at the top.	它不会把任何人的外观套到露西亚或杰森身上：要那样做，请点顶部的「露西亚」或「杰森」。
+creator.inc	7373	Search who to edit, e.g. bartender	搜索要编辑的人，例如 酒保
+creator.inc	7374	Show\x1f	显示\x1f
+creator.inc	7374	Everyone|Women|Men	全部|女性|男性
+creator.inc	7375	Age\x1f	年龄\x1f
+creator.inc	7375	Any age|Young adult|Middle-aged|Older	任意年龄|青年|中年|老年
+creator.inc	7376	Skin\x1f	肤色\x1f
+creator.inc	7376	Any skin|White|Latin|Black|East Asian|Middle Eastern|South Asian	任意肤色|白人|拉丁裔|黑人|东亚|中东|南亚
+creator.inc	7378	The nearest person to you	离你最近的人
+creator.inc	7378	whoever stands closest	站得最近的那位
+creator.inc	7383	in the editor now	正在编辑器中
+creator.inc	7386	Nobody fits. Clear the search box or choose 'Everyone', 'Any age' and 'Any skin'.	没有匹配的人。请清空搜索框，或选择「全部」「任意年龄」「任意肤色」。
+creator.inc	7390	v.keys = "Type to search   Up/Down choose   Enter: put the look on   Left/Right on a row of choices   PgUp/PgDn page   Esc or F5 close";	v.keys = "输入即搜索   上/下 选择   回车：套用外观   选项行用 左/右   PgUp/PgDn 翻页   Esc 或 F5 关闭";
+creator.inc	7391	PUT SOMEONE'S LOOK ON 	套用外观到 
+creator.inc	7393	Back to the original 	回到最初的 
+creator.inc	7394	This list changes how 	这个列表会改变 
+creator.inc	7394	 looks: the head, skin and body of the person you pick go on.	 的样子：你选中的人物的头部、皮肤和身体会被换上。
+creator.inc	7395	To edit a person of the world instead, press 'Any person' at the top.	若要改为编辑世界中的某个人物，请点顶部的「任意人物」。
+creator.inc	7396	Search whose look, e.g. bartender	搜索要套用谁的外观，例如 酒保
+creator.inc	7397	Show\x1f	显示\x1f
+creator.inc	7397	Everyone|Women|Men	全部|女性|男性
+creator.inc	7398	Age\x1f	年龄\x1f
+creator.inc	7398	Any age|Young adult|Middle-aged|Older	任意年龄|青年|中年|老年
+creator.inc	7399	Skin\x1f	肤色\x1f
+creator.inc	7399	Any skin|White|Latin|Black|East Asian|Middle Eastern|South Asian	任意肤色|白人|拉丁裔|黑人|东亚|中东|南亚
+creator.inc	7401	's own look	自己的外观
+creator.inc	7401	on now	当前已穿
+creator.inc	7403	This look's sunglasses\x1f	该外观的墨镜\x1f
+creator.inc	7403	Off|On	关|开
+creator.inc	7407	Experimental - head from: now click a person below (click here to cancel)	实验功能 - 换头：请在下方点选一个人（点此处取消）
+creator.inc	7409	Experimental - head from: 	实验功能 - 换头：
+creator.inc	7409	 (click to take it off)	（点击可卸下）
+creator.inc	7409	someone	某人
+creator.inc	7411	Experimental - head from another person	实验功能 - 换上他人的头
+creator.inc	7411	click, then pick a person	先点这里，再选一个人
+creator.inc	7413	The nearest person	最近的人物
+creator.inc	7413	stand within 4 m of them	站到他们 4 米以内
+creator.inc	7415	Surprise me: everything	随机生成：全部
+creator.inc	7415	look, face, body, clothes	外观、面部、身体、服装
+creator.inc	7417	Surprise me: just the look	随机生成：仅外观
+creator.inc	7417	any of the 	以下任意一个，共 
+creator.inc	7417	 below	 个
+creator.inc	7421	on now	当前已穿
+creator.inc	7421	head on now	头部已换上
+creator.inc	7423	Nobody fits. Clear the search box or choose 'Everyone', 'Any age' and 'Any skin'.	没有匹配的人。请清空搜索框，或选择「全部」「任意年龄」「任意肤色」。
+creator.inc	7426	v.keys = "Type to search   Up/Down choose   Enter: put that look on   PgUp/PgDn page   Esc or F5 close (keeps the change)";	v.keys = "输入即搜索   上/下 选择   回车：套用该外观   PgUp/PgDn 翻页   Esc 或 F5 关闭（保留改动）";
+creator.inc	7427	PUT SOMEONE'S LOOK ON 	套用外观到 
+creator.inc	7428	The head, hair, skin and clothes of the person you pick go onto 	你选中人物的头部、头发、皮肤和服装会套到 
+creator.inc	7428	. Save puts it on every 	 ���上。点保存可应用到世界中每一个 
+creator.inc	7428	 in the world.	 身上。
+creator.inc	7429	To edit someone else instead, use '1  Choose who to edit'.	若要改为编辑别人，请用「1  选择编辑对象」。
+creator.inc	7433	Search whose look, e.g. bartender	搜索要套用谁的外观，例如 酒保
+creator.inc	7434	Age\x1f	年龄\x1f
+creator.inc	7434	Any age|Young adult|Middle-aged|Older	任意年龄|青年|中年|老年
+creator.inc	7435	Skin\x1f	肤色\x1f
+creator.inc	7435	Any skin|White|Latin|Black|East Asian|Middle Eastern|South Asian	任意肤色|白人|拉丁裔|黑人|东亚|中东|南亚
+creator.inc	7446	's own look	自己的外观
+creator.inc	7446	on now	当前已穿
+creator.inc	7451	going on ...	正在套用……
+creator.inc	7451	on now	当前已穿
+creator.inc	7454	Nobody fits. Clear the search box or choose 'Any age' and 'Any skin'.	没有匹配的人。请清空搜索框，或选择「任意年龄」「任意肤色」。
+creator.inc	7457	v.keys = "Up/Down choose   Left/Right move a slider   Delete: back to their own   PgUp/PgDn page   Esc or F5 close (keeps the change)";	v.keys = "上/下 选择   左/右 拖动滑条   Delete：恢复他们原本的   PgUp/PgDn 翻页   Esc 或 F5 关闭（保留改动）";
+creator.inc	7458	 - A PERSON OF THE WORLD	 - 世界中的人物
+creator.inc	7459	What you change here goes onto every 	你在这里改动的内容会应用到世界中每一个 
+creator.inc	7459	 in the world. The one you play is not changed.	 身上。你操作的那个角色不会被改变。
+creator.inc	7461	Reading 	正在读取 
+creator.inc	7461	's body ...	的身体……
+creator.inc	7465	The whole body	整体身体
+creator.inc	7468	Height and build	身高与体格
+creator.inc	7468	their own	他们原本的
+creator.inc	7469	their own	他们原本的
+creator.inc	7470	Part by part: Chest, Belly and the other parts in the strip at the top.	分部位调节：胸部、腹部以及其他部位都在顶部的分页条里。
+creator.inc	7471	Put 	把 
+creator.inc	7471	 back as the game made them	 恢复为游戏原本的样子
+creator.inc	7474	The whole body	整体身体
+creator.inc	7477	Height and build	身高与体格
+creator.inc	7482	Body fat (all parts together)	身体脂肪（所有部位合计）
+creator.inc	7482	Muscle (all parts together)	肌肉（所有部位合计）
+creator.inc	7482	as is	保持原样
+creator.inc	7485	as made	游戏原样
+creator.inc	7487	Wet skin	湿身皮肤
+creator.inc	7487	as the game has it	保持游戏原状
+creator.inc	7489	No slider list found: the modmee_controls_default files belong next to the mod.	没有找到滑条列表：modmee_controls_default 系列文件需要和模组放在一起。
+creator.inc	7491	Surprise me: a random body	随机生成：随机身体
+creator.inc	7492	Reset the body	重置身体
+creator.inc	7498	v.keys = "Up/Down choose   Enter: put that outfit on   Delete: remove it   PgUp/PgDn page   Ctrl+Z undo   Esc or F5 close";	v.keys = "上/下 选择   回车：穿上该套装   Delete：删除   PgUp/PgDn 翻页   Ctrl+Z 撤销   Esc 或 F5 关闭";
+creator.inc	7502	OUTFITS - 	套装 - 
+creator.inc	7503	An outfit is what the Clothes and the Jewellery and accessories pages show: save it once, put it on again any time, on anyone with the same body (a woman's or a man's).	套装就是「服装」和「珠宝与配饰」两页当前显示的内容：保存一次，随时可以再穿上，且适用于任何同性别身体的人（女性或男性）。
+creator.inc	7504	Save what 	把 
+creator.inc	7504	 wears now as a new outfit	 现在穿的存为新套装
+creator.inc	7505	Surprise me	随机生成
+creator.inc	7505	a random outfit	随机一套服装
+creator.inc	7511	Saved outfits	已保存套装
+creator.inc	7513	Outfit 	套装 
+creator.inc	7516	No outfits saved yet. Dress 	还没有保存过套装。先在「服装」页给 
+creator.inc	7516	 on the Clothes page, then save it here.	 穿好衣服，再回到这里保存。
+creator.inc	7518	An outfit is one small text file in the modmee_saved folder (outfit_<number>.txt): it can be copied and shared.	一个套装就是 modmee_saved 文件夹里的一个小文本文件（outfit_<编号>.txt），可以复制和分享。
+creator.inc	7520	Clothes fit	服装贴合
+creator.inc	7521	Naked while adjusting\x1f	调节时裸体\x1f
+creator.inc	7521	Off|On	关|开
+creator.inc	7524	Build (the body and the clothes together)	体型（身体与服装一起调整）
+creator.inc	7526	as made	游戏原样
+creator.inc	7528	Motion	动态
+creator.inc	7532	off	关闭
+creator.inc	7537	v.keys = "Up/Down choose   Enter: put that saved character on   PgUp/PgDn page   Esc or F5 close (keeps the change)";	v.keys = "上/下 选择   回车：套用该已保存角色   PgUp/PgDn 翻页   Esc 或 F5 关闭（保留改动）";
+creator.inc	7540	PUT A SAVED CHARACTER ON 	套用已保存角色到 
+creator.inc	7541	A character you saved for Lucia or Jason goes onto 	你为露西亚或杰森保存的角色会套到 
+creator.inc	7541	: the look it sits on, its body sliders, size, skin tone and wardrobe go on too.	：它所在的外观、身体滑条、体型、肤色和衣柜都会一起应用。
+creator.inc	7547	Reading 	正在读取 
+creator.inc	7547	's body ...	的身体……
+creator.inc	7554	No saved characters yet. Make one on Lucia's or Jason's 'Saved characters' page, or put a saved character's .txt file into the modmee_saved folder.	还没有已保存的角色。可以在露西亚或杰森的「已保存角色」页创建一个，或把角色 .txt 文件放进 modmee_saved 文件夹。
+creator.inc	7555	The other way round	反向操作
+creator.inc	7556	Save 	把 
+creator.inc	7556	, as they are now, as a new character for 	（按现在的样子）保存为新的角色，归属 
+creator.inc	7557	Export 	导出 
+creator.inc	7557	 to share	用于分享
+creator.inc	7557	one file, everything saved	一个文件，包含全部已保存内容
+creator.inc	7557	press Save first	请先点保存
+creator.inc	7560	v.keys = g_ix_export ? "Up/Down choose   Enter: export that saved character to share   Delete: remove it   PgUp/PgDn page   Esc or F5 close"	v.keys = g_ix_export ? "上/下 选择   回车：导出该角色用于分享   Delete：删除   PgUp/PgDn 翻页   Esc 或 F5 关闭"
+creator.inc	7564	's saved characters	的已保存角色
+creator.inc	7565	Save what is on now as a new character	把当前的样子保存为新角色
+creator.inc	7566	Surprise me: a whole random character	随机生成：整个随机角色
+creator.inc	7566	save it if you like it	喜欢就保存
+creator.inc	7567	Enter on a character\x1f	对角色按回车\x1f
+creator.inc	7567	Puts it on|Exports it to share	穿上|导出分享
+creator.inc	7575	Character 	角色 
+creator.inc	7578	Nothing saved yet. What is on now is kept anyway: it comes back after every load and restart.	还没有保存内容。当前的样子仍会被保留：每次载入或重启后都会恢复。
+creator.inc	7580	Tools	工具
+creator.inc	7581	Reset everything to the base look	把一切重置为初始外观
+creator.inc	7582	Stop reading everyone	停止读取所有人物
+creator.inc	7582	Read everyone once	读取所有人物一次
+creator.inc	7583	Reading everyone takes some minutes; you can keep playing. Nothing is put on anyone. After that every look goes on in about a second.	读取所有人物需要几分钟，这期间可以继续游戏，不会给任何人套用外观。完成后再套用外观约需一秒。
+creator.inc	7585	v.keys = "Up/Down choose   Left/Right move a slider   Delete: back to their own   PgUp/PgDn page   Esc or F5 close (keeps the change)";	v.keys = "上/下 选择   左/右 拖动滑条   Delete：恢复他们原本的   PgUp/PgDn 翻页   Esc 或 F5 关闭（保留改动）";
+creator.inc	7587	Reading 	正在读取 
+creator.inc	7587	's body ...	的身体……
+creator.inc	7600	Not clear what these move	看不出这些会动到哪里
+creator.inc	7604	as is	保持原样
+creator.inc	7609	's body has none of these.	的身体没有这些滑条。
+creator.inc	7613	Sliders the game gives no name. Each name is a guess from the parts of the body it was seen to move; what moves most comes first.	这些是游戏没有命名的滑条。名称根据观察到的身体影响部位推测，影响最大的排在前面。
+creator.inc	7615	Surprise me	随机生成
+creator.inc	7615	random sliders on this page	本页随机滑条
+creator.inc	7629	as is	保持原样
+creator.inc	7633	Not clear what these move	看不出这些会动到哪里
+creator.inc	7639	as is	保持原样
+creator.inc	7644	No sliders here for this character.	这个角色没有相关滑条。
+creator.inc	7651	v.keys = "Pad: D-pad choose, move a slider   A pick (hold on a slider: back to its start)   LB/RB page   right stick turn, zoom   R3 view   B back, close";	v.keys = "手柄：方向键选择、拖动滑条   A 选定（按住滑条：回到起点）   LB/RB 翻页   右摇杆转动、缩放   R3 视角   B 返回、关闭";
+creator.inc	7653	if (const auto at = v.keys.rfind("Esc or F5 close"); at != std::string::npos)	if (const auto at = v.keys.rfind("Esc 或 F5 关闭"); at != std::string::npos)

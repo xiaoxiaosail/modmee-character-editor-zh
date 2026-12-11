@@ -1,0 +1,3 @@
+impex.inc	491	g_cc_note = std::string("全部 40 个名额已被占满：") + (jason ? "Jason" : "Lucia") + "'s saved characters are taken: remove one first (select it, press Delete), then import again.";	g_cc_note = std::string("已保存角色名额已满（全部 40 个）：请先删除一个（选中后按 Delete），然后再导入。");
+impex.inc	491	Jason	杰森
+impex.inc	491	Lucia	露西亚

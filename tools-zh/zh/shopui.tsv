@@ -1,0 +1,108 @@
+﻿# shopui.inc 汉化映射
+shopui.inc	227	{"Someone's look", "Look"}, {"Hair and beard", "Hair"}, {"Makeup and nails", "Makeup"}, {"Jewellery and accessories", "Accessories"},	{"某人的外观", "外观"}, {"头发与胡须", "头发"}, {"妆容与指甲", "妆容"}, {"珠宝与配饰", "配饰"},
+shopui.inc	228	{"Fit, naked and motion", "Fit & motion"}, {"Saved characters", "Saved"}, {"More sliders", "More"}, {"Belly and waist", "Belly"},	{"贴合、裸体与动态", "贴合与动作"}, {"已保存角色", "已保存"}, {"更多滑条", "更多"}, {"腹部与腰", "腹部"},
+shopui.inc	229	{"Hips and butt", "Hips"}, {"Arms and shoulders", "Arms"}, {"Neck and head", "Neck"}, {"Choose who to edit", "People"},	{"胯与臀", "臀部"}, {"手臂与肩", "手臂"}, {"颈部与头", "颈部"}, {"选择编辑对象", "人物"},
+shopui.inc	230	{"Their look", "Their look"}};	{"他们的外观", "他们的外观"}};
+shopui.inc	692	Adjust	调整
+shopui.inc	694	Reset	重置
+shopui.inc	696	Change	更改
+shopui.inc	698	Keep	保留
+shopui.inc	700	Confirm	确认
+shopui.inc	702	Editing	编辑中
+shopui.inc	702	Choose	选择
+shopui.inc	702	Put on	穿上
+shopui.inc	702	Switch	切换
+shopui.inc	704	Selected	已选中
+shopui.inc	704	Select	选择
+shopui.inc	707	Kind	类别
+shopui.inc	710	Remove	卸下
+shopui.inc	713	Search	搜索
+shopui.inc	714	Category	分类
+shopui.inc	715	Rotate	旋转
+shopui.inc	717	Close	关闭
+shopui.inc	910	Black	黑色
+shopui.inc	910	Dark brown	深棕
+shopui.inc	910	Auburn	栗红
+shopui.inc	910	Copper	铜色
+shopui.inc	910	Blonde	金发
+shopui.inc	911	Platinum	白金
+shopui.inc	911	Silver	银色
+shopui.inc	911	Rose	玫瑰
+shopui.inc	911	Teal	青绿
+shopui.inc	976	static const char* const N[43] = {"Top", "Shirt", "Sweatshirt", "Hoodie", "Jacket", "Vest", "Bra", "Bodysuit", "Dress", "Coverall", "Pants", "Shorts",	static const char* const N[43] = {"上衣", "衬衫", "运动衫", "连帽卫衣", "夹克", "背心", "文胸", "连体衣", "连衣裙", "连身衣", "长裤", "短裤",
+shopui.inc	977	"Skirt", "Bikini", "Leggings", "Shoes", "Socks", "Hat", "Helmet", "Mask", "Glasses", "Headphones", "Necklace", "Watch",	"短裙", "比基尼", "打底裤", "鞋", "袜子", "帽子", "头盔", "面具", "眼镜", "耳机", "项链", "手表",
+shopui.inc	978	"Bracelet", "Ring", "Gloves", "Bag", "Armor", "Outfit", "Clothing", "Hairstyle", "Hair colour", "Beard", "Beard colour",	"手链", "戒指", "手套", "包", "护甲", "套装", "服装", "发型", "发色", "胡须", "胡须颜色",
+shopui.inc	979	"Eyebrows", "Makeup", "Nails", "Tattoo", "Piercing", "Grill", "Chest hair", "Other"};	"眉毛", "妆容", "指甲", "纹身", "穿孔", "牙饰", "胸毛", "其他"};
+shopui.inc	980	Piece	物品
+shopui.inc	1094	NOTHING	无
+shopui.inc	1094	ORIGINAL	原始
+shopui.inc	1105	Taking picture	正在拍摄
+shopui.inc	1257	BEARD & BROWS	胡须与眉毛
+shopui.inc	1257	HAIR COLOUR	发色
+shopui.inc	1262	The game's own	游戏原本的
+shopui.inc	1267	pick on the wheel	在色轮上选取
+shopui.inc	1272	Default	默认
+shopui.inc	1276	RECENT	最近
+shopui.inc	1278	none yet	暂无
+shopui.inc	1294	if (has("saved"))	if (has("已保存") || has("saved"))
+shopui.inc	1296	if (has("choose") || has("people"))	if (has("选择") || has("人物") || has("choose") || has("people"))
+shopui.inc	1298	if (has("character"))	if (has("角色") || has("character"))
+shopui.inc	1300	if (has("look"))	if (has("外观") || has("look"))
+shopui.inc	1302	if (has("face"))	if (has("面部") || has("face"))
+shopui.inc	1304	if (has("hair"))	if (has("头发") || has("hair"))
+shopui.inc	1306	if (has("makeup"))	if (has("妆容") || has("makeup"))
+shopui.inc	1308	if (has("tattoo"))	if (has("纹身") || has("tattoo"))
+shopui.inc	1310	if (has("clothes"))	if (has("服装") || has("clothes"))
+shopui.inc	1312	if (has("jewel") || has("accessor"))	if (has("珠宝") || has("配饰") || has("jewel") || has("accessor"))
+shopui.inc	1314	if (has("fit") || has("motion"))	if (has("贴合") || has("动作") || has("fit") || has("motion"))
+shopui.inc	1316	if (has("body"))	if (has("身体") || has("body"))
+shopui.inc	1318	if (has("more") || has("slider"))	if (has("更多") || has("滑条") || has("more") || has("slider"))
+shopui.inc	1401	TRYING ON	试穿中
+shopui.inc	1401	ON NOW	当前已穿
+shopui.inc	1514	Any person	任意人物
+shopui.inc	1514	Choose who to edit	选择编辑对象
+shopui.inc	1526	MODMEE  \xC2\xB7  CHARACTER	MODMEE  \xC2\xB7  角色
+shopui.inc	1527	Character	角色
+shopui.inc	1615	ALL	全部
+shopui.inc	1623	WEARING	当前穿戴
+shopui.inc	1869	CLEAR	清空
+shopui.inc	1915	TRYING ON	试穿中
+shopui.inc	1938	 STYLES	 种款式
+shopui.inc	1940	Style 	款式 
+shopui.inc	1982	LOADING	载入中
+shopui.inc	1982	EDITING	编辑中
+shopui.inc	2037	PRESS AGAIN	再按一次
+shopui.inc	2079	Working on the look...	正在处理外观……
+shopui.inc	2189	LOADING INTO THE EDITOR	正在载入编辑器
+shopui.inc	2189	READY	就绪
+shopui.inc	2191	Character	角色
+shopui.inc	2197	static const char* const done_n[4] = {"Copy made", "Dressed", "Look put on", "Ready"};	static const char* const done_n[4] = {"复制完成", "已穿衣", "外观已应用", "就绪"};
+shopui.inc	2198	static const char* const now_n[4] = {"Making the copy", "Dressing", "Putting the look on", "Ready"};	static const char* const now_n[4] = {"正在复制", "正在穿衣", "正在应用外观", "就绪"};
+shopui.inc	2222	Taking longer than usual: the game is still loading this body.	比平常更慢：游戏仍在载入这具身体。
+shopui.inc	2223	The picture shows once the copy is ready.	复制完成后就会显示图像。
+shopui.inc	2264	TAKING PICTURES	正在拍摄
+shopui.inc	2270	Getting ready	准备中
+shopui.inc	2279	Cards on screen first, then the ones around them. Scrolling is fine.	先拍屏幕上的卡片，再拍周围的卡片。可以正常滚动。
+shopui.inc	2281	A click on a piece or Esc pauses. Your outfit stays exactly as it is.	点击任意一件物品或按 Esc 即可暂停。你的套装会保持原样。
+shopui.inc	2309	SAVE LOOK	保存外观
+shopui.inc	2309	SAVE	保存
+shopui.inc	2310	WEAR	穿上
+shopui.inc	2311	PRESS AGAIN	再按一次
+shopui.inc	2311	RESET	重置
+shopui.inc	2312	REDO	重做
+shopui.inc	2313	UNDO	撤销
+shopui.inc	2349	for (const char* tag : {" - not saved yet", " - saved"})	for (const char* tag : {" - 尚未保存", " - 已保存"})
+shopui.inc	2351	unsaved = std::string(tag) == " - not saved yet";	unsaved = std::string(tag) == " - 尚未保存";
+shopui.inc	2355	Choose who to edit	选择编辑对象
+shopui.inc	2362	LOOK	外观
+shopui.inc	2363	NOT SAVED	未保存
+shopui.inc	2363	CHANGED	已修改
+shopui.inc	2369	LOOK	外观
+shopui.inc	2382	LUCIA	露西亚
+shopui.inc	2382	JASON	杰森
+shopui.inc	2383	ANY PERSON	任意人物
+shopui.inc	2414	DOTS ON	节点：显示
+shopui.inc	2414	DOTS OFF	节点：隐藏
+shopui.inc	2415	HOLD: BEFORE	按住：改动前
+shopui.inc	2416	SURPRISE ME	随机生成
+shopui.inc	2519	static const char* vn[5] = {"FACE", "UPPER BODY", "LEGS", "FEET", "WHOLE BODY"};	static const char* vn[5] = {"面部", "上半身", "腿", "脚", "全身"};

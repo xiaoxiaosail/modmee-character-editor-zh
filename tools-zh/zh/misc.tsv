@@ -1,0 +1,70 @@
+﻿# 其余文件的提示文本汉化映射
+plugin.cpp	3497	Back to the first look: 	已回到最初的外观：
+plugin.cpp	3505	Back to Lucia: 	已回到露西亚：
+plugin.cpp	3644	label = name.rfind("cs_", 0) == 0 ? name.substr(3) : name;	label = name.rfind("cs_", 0) == 0 ? name.substr(3) : name;
+plugin.cpp	3684	For this character: in the editor (	针对此角色：在编辑器中（
+plugin.cpp	3684	).	）。
+plugin.cpp	3795	Nobody within 4 m: stand closer to the person.	4 米内没有人：请再靠近那个人一点。
+plugin.cpp	3802	The nearest person is refused (adults only): the look stays as it was.	最近的人无法编辑（仅限成年人）：外观保持原样。
+impex.inc	209	Character 	角色 
+impex.inc	209	 is gone.	 已消失。
+impex.inc	236	 could not be written to 	 无法写入 
+impex.inc	242	Exported: 	已导出：
+impex.inc	242	 - send that file. 'Open the folder' below shows it.	 - 把这个文件分享出去。点下方「打开文件夹」即可看到。
+impex.inc	252	Nothing saved for this person yet: press Save first - the file is made from what is saved.	还没有为这个人物保存过：请先点保存 - 文件是根据已保存的内容生成的。
+impex.inc	289	A person	某个人物
+impex.inc	293	 could not be written to 	 无法写入 
+impex.inc	299	Exported: 	已导出：
+impex.inc	299	 - send that file. 'Open the folder' below shows it.	 - 把这个文件分享出去。点下方「打开文件夹」即可看到。
+impex.inc	491	All 40 places of 	全部 40 个名额已被占满：
+impex.inc	491	's saved characters are taken: remove one first (select it, press Delete).	 的已保存角色请先删除一个（选中后按 Delete）。
+impex.inc	495	The character could not be written into modmee_saved.	无法把角色写入 modmee_saved 文件夹。
+impex.inc	585	That file is of a person who cannot be edited: adults only.	这个文件里的人物无法编辑：仅限成年人。
+impex.inc	604	Their change now could not be kept aside: nothing imported.	无法暂存他们当前的改动：没有导入任何内容。
+impex.inc	609	The file for 	文件 
+impex.inc	609	 could not be written: nothing imported.	 写入失败：没有导入任何内容。
+impex.inc	617	: every 	 ：世界中每一个 
+impex.inc	617	 in the world gets it.	 都会应用。
+impex.inc	659	The character could not be read in: nothing changed.	无法读入该角色：没有做任何改动。
+impex.inc	681	That file is gone from the folder.	该文件已从文件夹中消失。
+impex.inc	687	Still reading the game's wardrobe: import again in a moment.	仍在读取游戏衣柜：请稍后再导入一次。
+impex.inc	693	 cannot be imported: 	 无法导入：
+impex.inc	709	 is 	 现在是 
+impex.inc	709	's character 	 的角色 
+impex.inc	709	 now: Enter on it puts it on.	：对它按回车即可穿上。
+impex.inc	722	The folder opens in Explorer: 	已在资源管理器中打开文件夹：
+impex.inc	734	Shared characters	共享角色
+impex.inc	739	A shared character is one .txt file in 	一个共享角色就是 
+impex.inc	739	. Put a file someone sent you there and it shows up here. 	 里的一个 .txt 文件。把别人发来的文件放进该文件夹，它就会出现在这里。
+impex.inc	740	Enter puts it on 	回车会套用到 
+impex.inc	740	.	。
+impex.inc	741	Open the folder	打开文件夹
+impex.inc	754	No shared characters in the folder yet.	文件夹里还没有共享角色。
+impex.inc	762	Enter on a saved character now exports it: one file in 	现在对已保存角色按回车会导出：在以下位置生成一个文件 
+impex.inc	762	.	。
+impex.inc	768	Press Save first: the file is made from what is saved of 	请先点保存：文件是根据已保存的内容生成的 
+impex.inc	768	.	。
+other_look.inc	272	Could not take that look: 	无法套用该外观：
+other_look.inc	361	This page works for Lucia and Jason.	此页仅适用于露西亚和杰森。
+other_look.inc	365	Still reading everyone (	仍在读取所有人物（
+other_look.inc	365	): wait for it, or stop it on this page.	）：请等待，或在本页停止。
+other_look.inc	369	Still busy with the last choice: try in a moment.	上一项还在处理中：请稍后再试。
+other_look.inc	378	He already wears his own look.	他已经是自己的外观了。
+other_look.inc	386	His own look comes back in a moment.	他原本的外观稍后就会恢复。
+other_look.inc	408	Nobody within 4 m.	4 米内没有人。
+other_look.inc	414	Refused: adults only.	已拒绝：仅限成年人。
+other_look.inc	419	the person next to him	他旁边的那个人
+other_look.inc	422	That is not a person model this game knows.	游戏不认识这个人物模型。
+other_look.inc	678	Take his own look back first, then read everyone.	请先让他恢复自己的外观，然后再读取所有人物。
+other_look.inc	694	Reading people: 	正在读取人物：
+other_look.inc	1097	Switch Naked off first.	请先关闭「裸体」。
+other_look.inc	1127	His own look did not load: try again.	他原本的外观没有加载成功：请重试。
+other_look.inc	1150	His own look is back.	他原本的外观已恢复。
+other_look.inc	1154	His own look could not be put back: try again.	无法恢复他原本的外观：请重试。
+other_look.inc	1177	He now wears the look of 	他现在是 
+other_look.inc	1177	.	的外观。
+bodyswap.inc	539	The character's own body takes over first; the editor opens in a moment.	角色自身的身体会先接管，编辑器稍后打开。
+cat_reset.inc	42	's own	自己的
+cat_reset.inc	55	: 	 ：
+cat_reset.inc	55	's own already.	本来就是自己的。
+cat_reset.inc	65	's original already.	本来就是原始的。

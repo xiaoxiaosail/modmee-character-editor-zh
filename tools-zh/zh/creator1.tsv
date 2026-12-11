@@ -1,0 +1,132 @@
+﻿# creator.inc 汉化映射（一）：滑条名、身体部位、人物筛选、分页行
+creator.inc	259	put = "right back";	put = "右后";
+creator.inc	261	put = "left back";	put = "左后";
+creator.inc	263	put = "left";	put = "左";
+creator.inc	265	put = "right";	put = "右";
+creator.inc	267	put = "lower";	put = "下";
+creator.inc	269	put = "lower";	put = "下";
+creator.inc	323	{" (left)", " (right)"}	{"（左）", "（右）"}
+creator.inc	362	put = "eyebrows";	put = "眉毛";
+creator.inc	364	put = "eyelids";	put = "眼睑";
+creator.inc	366	put = "lips";	put = "嘴唇";
+creator.inc	368	put = "behind the ear";	put = "耳后";
+creator.inc	370	put = "ear";	put = "耳";
+creator.inc	372	put = "top of the shoulder";	put = "肩顶";
+creator.inc	374	put = "back of the neck";	put = "颈后";
+creator.inc	376	put = "neck";	put = "颈";
+creator.inc	378	put = "head";	put = "头";
+creator.inc	380	put = "shoulder blade";	put = "肩胛";
+creator.inc	382	put = "lower back";	put = "下背";
+creator.inc	384	put = "middle back";	put = "中背";
+creator.inc	386	put = "upper back";	put = "上背";
+creator.inc	388	put = "shoulder";	put = "肩";
+creator.inc	390	put = "armpit";	put = "腋下";
+creator.inc	392	put = "chest";	put = "胸";
+creator.inc	394	put = "breast";	put = "乳房";
+creator.inc	396	put = "inner elbow";	put = "肘内侧";
+creator.inc	398	put = "above the elbow";	put = "肘上";
+creator.inc	400	put = "elbow";	put = "肘";
+creator.inc	402	put = "triceps";	put = "三头肌";
+creator.inc	404	put = "biceps";	put = "二头肌";
+creator.inc	406	put = "forearm";	put = "小臂";
+creator.inc	408	put = "upper arm";	put = "上臂";
+creator.inc	410	put = "hand";	put = "手";
+creator.inc	412	put = "fingers";	put = "手指";
+creator.inc	414	put = "back of the thigh";	put = "大腿后侧";
+creator.inc	416	put = "thigh";	put = "大腿";
+creator.inc	418	put = "calf";	put = "小腿";
+creator.inc	420	put = "knee";	put = "膝";
+creator.inc	422	put = "toes";	put = "脚趾";
+creator.inc	424	put = "foot";	put = "脚";
+creator.inc	426	put = "cleavage";	put = "乳沟";
+creator.inc	428	put = "butt";	put = "臀部";
+creator.inc	430	put = "hips";	put = "胯";
+creator.inc	432	put = "belly";	put = "腹部";
+creator.inc	441	out += (i ? " and " : "") + parts[i];	out += (i ? "、" : "") + parts[i];
+creator.inc	446	const char* r = g == "Neck and head" ? "Head" : g == "Chest" ? "Chest" : g == "Belly and waist" ? "Belly" : g == "Hips and butt" ? "Hips"	const char* r = g == "Neck and head" ? "头" : g == "Chest" ? "胸" : g == "Belly and waist" ? "腹" : g == "Hips and butt" ? "胯"
+creator.inc	447	: g == "Legs" ? "Legs" : g == "Arms and shoulders" ? "Arms" : g == "Back" ? "Back" : "Body";	: g == "Legs" ? "腿" : g == "Arms and shoulders" ? "臂" : g == "Back" ? "背" : "身体";
+creator.inc	451	side = lefts ? " (left)" : " (right)";	side = lefts ? "（左）" : "（右）";
+creator.inc	468	Back fat: more	背部脂肪：增加
+creator.inc	469	Back fat: less	背部脂肪：减少
+creator.inc	470	Belly fat: more	腹部脂肪：增加
+creator.inc	471	Belly fat: less	腹部脂肪：减少
+creator.inc	472	Butt fat: more	臀部脂肪：增加
+creator.inc	473	Butt fat: less	臀部脂肪：减少
+creator.inc	474	Calves fat: more	小腿脂肪：增加
+creator.inc	475	Calves fat: less	小腿脂肪：减少
+creator.inc	476	Chest fat: more	胸部脂肪：增加
+creator.inc	477	Chest fat: less	胸部脂肪：减少
+creator.inc	478	Forearms fat: more	小臂脂肪：增加
+creator.inc	479	Forearms fat: less	小臂脂肪：减少
+creator.inc	480	Hips fat: more	胯部脂肪：增加
+creator.inc	481	Hips fat: less	胯部脂肪：减少
+creator.inc	482	Love handles fat: more	腰间赘肉：增加
+creator.inc	483	Love handles fat: less	腰间赘肉：减少
+creator.inc	484	Neck fat: more	颈部脂肪：增加
+creator.inc	485	Neck fat: less	颈部脂肪：减少
+creator.inc	486	Shoulders fat: more	肩部脂肪：增加
+creator.inc	487	Shoulders fat: less	肩部脂肪：减少
+creator.inc	488	Thighs fat: more	大腿脂肪：增加
+creator.inc	489	Thighs fat: less	大腿脂肪：减少
+creator.inc	490	Upper arms fat: more	上臂脂肪：增加
+creator.inc	491	Upper arms fat: less	上臂脂肪：减少
+creator.inc	492	Back muscle	背部肌肉
+creator.inc	493	Belly muscle	腹部肌肉
+creator.inc	494	Butt muscle	臀部肌肉
+creator.inc	495	Calves muscle	小腿肌肉
+creator.inc	496	Chest muscle	胸部肌肉
+creator.inc	497	Forearms muscle	小臂肌肉
+creator.inc	498	Hips muscle	胯部肌肉
+creator.inc	499	Love handles muscle	腰间赘肉肌肉
+creator.inc	500	Neck muscle	颈部肌肉
+creator.inc	501	Shoulders muscle	肩部肌肉
+creator.inc	502	Thighs muscle	大腿肌肉
+creator.inc	503	Upper arms muscle	上臂肌肉
+creator.inc	504	Butt size	臀部大小
+creator.inc	505	Breasts: bigger	乳房：变大
+creator.inc	506	Breasts: smaller	乳房：变小
+creator.inc	507	Breasts: higher	乳房：上提
+creator.inc	508	Breasts: lower	乳房：下移
+creator.inc	509	Breasts: further apart	乳房：间距加大
+creator.inc	510	Breasts: closer together	乳房：间距减小
+creator.inc	511	Chest: higher	胸部：上提
+creator.inc	512	Chest: lower	胸部：下移
+creator.inc	513	Breasts: round and high-set	乳房：圆挺
+creator.inc	514	Breasts: less round	乳房：平滑
+creator.inc	515	Cleavage: more	乳沟：加深
+creator.inc	516	Cleavage: less	乳沟：变浅
+creator.inc	517	Belly roundness	腹部圆润度
+creator.inc	518	Hip width	胯部宽度
+creator.inc	519	Hips: higher	胯部：上提
+creator.inc	520	Hips: lower	胯部：下移
+creator.inc	521	Biceps muscle	二头肌
+creator.inc	522	Triceps muscle	三头肌
+creator.inc	2078	Back fat	背部脂肪
+creator.inc	2078	Belly fat	腹部脂肪
+creator.inc	2078	Butt fat	臀部脂肪
+creator.inc	2079	Calves fat	小腿脂肪
+creator.inc	2079	Chest fat	胸部脂肪
+creator.inc	2079	Forearms fat	小臂脂肪
+creator.inc	2080	Hips fat	胯部脂肪
+creator.inc	2080	Love handles	腰间赘肉
+creator.inc	2080	Neck fat	颈部脂肪
+creator.inc	2081	Shoulders fat	肩部脂肪
+creator.inc	2081	Thighs fat	大腿脂肪
+creator.inc	2081	Upper arms fat	上臂脂肪
+creator.inc	2082	Breast size	乳房大小
+creator.inc	2082	Breast height	乳房高度
+creator.inc	2082	Breasts apart	乳房间距
+creator.inc	2083	Chest height	胸部高度
+creator.inc	2083	Breast roundness	乳房圆润度
+creator.inc	2083	Cleavage	乳沟
+creator.inc	2084	Hip height	胯部高度
+creator.inc	2451	static const char* const CC_SEX[] = {"everyone", "women", "men"};	static const char* const CC_SEX[] = {"全部", "女性", "男性"};
+creator.inc	2452	static const char* const CC_AGE[] = {"any age", "young adult", "middle-aged", "older"};	static const char* const CC_AGE[] = {"任意年龄", "青年", "中年", "老年"};
+creator.inc	2453	static const char* const CC_SKIN[] = {"any skin", "white", "latin", "black", "east asian", "middle eastern", "south asian"};	static const char* const CC_SKIN[] = {"任意肤色", "白人", "拉丁裔", "黑人", "东亚", "中东", "南亚"};
+creator.inc	2478	return std::string(t->sex == 1 ? "woman" : "man") + ", " + CC_AGE[t->age] + ", " + CC_SKIN[t->skin];	return std::string(t->sex == 1 ? "女性" : "男性") + "，" + CC_AGE[t->age] + "，" + CC_SKIN[t->skin];
+creator.inc	2480	return sx == 1 ? "woman" : "man";	return sx == 1 ? "女性" : "男性";
+creator.inc	2288	g_cc_note = redo ? "Nothing to redo." : "Nothing to undo.";	g_cc_note = redo ? "没有可重做的改动。" : "没有可撤销的改动。";
+creator.inc	2331	g_cc_note = redo ? "Redone." : "Undone (Redo brings it back).";	g_cc_note = redo ? "已重做。" : "已撤销（重做可恢复）。";
+creator.inc	2343	Before your changes (let go to see them again).	改动之前的样子（松开即可恢复查看）。
+creator.inc	1620	This build cannot measure; it uses the list that came with it.	此版本无法测量，将使用随附的列表。
+creator.inc	878	No dots: the character's body could not be read right now.	没有节点：当前无法读取该角色的身体。

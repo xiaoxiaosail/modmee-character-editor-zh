@@ -1,0 +1,74 @@
+name: build-windows
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 环境信息
+        run: |
+          cmake --version
+          echo "SDK 头文件:"
+          dir third_party\vise\sdk\include
+
+      - name: 配置 (CMake + MSVC x64)
+        run: cmake -S source -B build -A x64 -DVISE_SDK="${{ github.workspace }}/third_party/vise/sdk/include"
+
+      - name: 编译 Release
+        run: cmake --build build --config Release --parallel
+
+      - name: 检查产物
+        run: |
+          if (!(Test-Path build\Release\modmee.asi)) { throw "缺少 modmee.asi" }
+          if (!(Test-Path build\Release\modmee_core.dll)) { throw "缺少 modmee_core.dll" }
+          Get-ChildItem build\Release | Format-Table Name, Length
+        shell: pwsh
+
+      - name: 打包
+        run: |
+          $dst = "dist/ModmeeCharacterEditor-zh"
+          New-Item -ItemType Directory -Force -Path "$dst/modmee_core" | Out-Null
+          Copy-Item build/Release/modmee.asi        "$dst/modmee.asi"
+          Copy-Item build/Release/modmee_core.dll   "$dst/modmee_core/modmee_core.dll"
+          Copy-Item plugins/modmee_people.txt                        "$dst/"
+          Copy-Item plugins/modmee_controls_default.txt               "$dst/"
+          Copy-Item plugins/modmee_controls_default_072b3ff4.txt      "$dst/"
+          Copy-Item plugins/modmee_src_shape.txt                      "$dst/"
+          Copy-Item README-zh.md                                      "$dst/使用说明.md"
+          Copy-Item 汉化说明.md                                       "$dst/汉化说明.md"
+          Copy-Item LICENSE                                           "$dst/LICENSE"
+          Copy-Item NOTICE.md, NOTICE-Z-ROX.md, NOTICE-wardrobe.md     "$dst/"
+          Copy-Item third_party/vise/LICENSE                          "$dst/NOTICE-VISE-MIT.txt"
+          Compress-Archive -Path "$dst/*" -DestinationPath "ModmeeCharacterEditor-zh.zip" -Force
+          Get-ChildItem ModmeeCharacterEditor-zh.zip | Format-Table Name, Length
+        shell: pwsh
+
+      - name: 上传构建产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: ModmeeCharacterEditor-zh
+          path: |
+            ModmeeCharacterEditor-zh.zip
+            build/Release/modmee.asi
+            build/Release/modmee_core.dll
+
+      - name: 发布 Release（打 tag 时）
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ModmeeCharacterEditor-zh.zip
+          name: 汉化版 ${{ github.ref_name }}
+          body: |
+            Modmee 角色编辑器 简体中文版（基于上游 0.30.1）。
+
+            解压后把 modmee.asi、modmee_core 文件夹和四个 txt 数据文件复制到 VISE 的 plugins 目录。
+            详见压缩包内的「使用说明.md」。
